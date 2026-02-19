@@ -66,6 +66,12 @@ class _HomeScreenState extends State<HomeScreen> {
 
     result = res.toString();
     resultController.text = result;
+    firstNumber = result;
+    secondNumber = "";
+    operator = "";
+    userInput = firstNumber;
+    inputController.text = userInput;
+
 
   }
 
